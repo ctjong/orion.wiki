@@ -1,5 +1,3 @@
-# Orion API
-
 [![npm](https://img.shields.io/npm/dt/orion-api.svg)]() [![npm](https://img.shields.io/npm/v/orion-api.svg)]() [![David](https://img.shields.io/david/ctjong/orion.svg)]()
 
 Orion is a configurable server application, which allows you to build a fully functional REST API in just a few steps! This library is built on top of [Express](https://expressjs.com/). It sets up all the necessary CRUD data endpoints, file uploads, authentication endpoints, and error handling.
